@@ -15,3 +15,7 @@ VR 创作、手部交互、共享空间和浏览器体验。
 ## 相关方向
 
 [增强现实与空间交互](https://github.com/AboutAR) · [游戏外设与输入](https://github.com/AboutGamingEquipment)
+
+## 相关项目
+
+[AboutUnity/PhotonVR](https://github.com/AboutUnity/PhotonVR)
